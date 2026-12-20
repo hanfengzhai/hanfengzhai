@@ -27,21 +27,6 @@ My research sits at the intersection of theoretical solid mechanics, multiscale 
 
 ---
 
-## Selected Research Software
-
-| Repository | Scope | Reference |
-|---|---|---|
-| [OpenDiS](https://github.com/hanfengzhai/OpenDiS) | Open Dislocation Simulator for discrete dislocation dynamics | [OpenDiS Docs](https://opendis.github.io/OpenDiS/) |
-| [BubbleNet](https://github.com/hanfengzhai/BubbleNet) | Physics-informed neural networks for microfluidic bubble flow (PyTorch 2) | *AIP Advances* (2022) |
-| [PIDOC](https://github.com/hanfengzhai/PIDOC) | Signal-encoded neural control for nonlinear van der Pol dynamics (PyTorch 2) | *Mathematics* (2022) |
-| [FNO-Elasticity](https://github.com/hanfengzhai/FNO-Elasticity) | 2D Fourier Neural Operator for composite linear elasticity (PyTorch 2) | Course & research benchmark |
-| [PyLAMDO](https://github.com/hanfengzhai/PyLAMDO) | Python-LAMMPS Bayesian optimization for active antimicrobial surfaces | *ACS Biomater. Sci. Eng.* (2023) |
-| [materials-discovery-benchmark](https://github.com/hanfengzhai/materials-discovery-benchmark) | Inverse optimization benchmarks for crystal property discovery | *APL Materials* (2024) |
-| [multiscale-graphene-fracture](https://github.com/hanfengzhai/multiscale-graphene-fracture) | Quantized fracture mechanics and thermal-gradient graphene MD analysis | *Int. J. Appl. Mech.* (2023) |
-| [HydrogenMSG](https://github.com/hanfengzhai/HydrogenMSG) | Computational modeling of hydrogen-materials interactions | Active research |
-
----
-
 ## Academic Service and Recognition
 
 - **Conference Organization:** Co-organizer, [CompFest 2027](https://compfest.stanford.edu/) at Stanford University.
